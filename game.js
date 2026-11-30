@@ -804,18 +804,17 @@ function playerTwoHeight(updatedHeight) {
 // CONTROLS
 
 const pressedKeys = new Set()
-let slideTimerID
+
 let slideBoostCompletedOne = false
 let slideBoostCompletedTwo = false
+let p1LastSlideBoost = 0
+let p2LastSlideBoost = 0
 
 let punchPressTime = 0
 let secondPunchPressTime = 0
 let punchPressTimeTwo = 0
 let secondPunchPressTimeTwo = 0
 let projectileTimeLimit = 500
-
-let playerOneDead = false
-let playerTwoDead = false
 
 window.addEventListener('keydown', function(p){
     const {p2HealthPercent, p1HealthPercent} = healthCalc()
@@ -825,33 +824,34 @@ window.addEventListener('keydown', function(p){
     if (p1HealthPercent > 0) {
             // COMBINATIONS 
         if (pressedKeys.has('KeyS') && pressedKeys.has('KeyD')) {
-
-            if (slideBoostCompletedOne === false) {
+            const p1BoostPassed = Date.now() - p1LastSlideBoost 
+            if (slideBoostCompletedOne === false && p1BoostPassed >= 1000) {
                 playerOneHeight(75)
                 playerone.velocity.vxr = 10
+                p1LastSlideBoost = Date.now()
 
                 this.setTimeout(() => {
                 slideBoostCompletedOne = true
                 }, 500)
-            }
-
-            if (slideBoostCompletedOne === true) {
+            } else {
                 playerone.velocity.vxr = 2.5
+                playerOneHeight(75)
             }
         }
         else if (pressedKeys.has('KeyS') && pressedKeys.has('KeyA')) {
-            
-            if (slideBoostCompletedOne === false) {
+            const p1BoostPassed = Date.now() - p1LastSlideBoost
+            if (slideBoostCompletedOne === false && p1BoostPassed >= 1000) {
                 playerOneHeight(75)
                 playerone.velocity.vxl = -10
+                p1LastSlideBoost = Date.now()
 
                 this.setTimeout(() => {
                     slideBoostCompletedOne = true
                 }, 500)
-            }
-
-            if (slideBoostCompletedOne === true)
+            } else {
                 playerone.velocity.vxl = -2.5
+                playerOneHeight(75)
+            }
         } 
                 //for projectile
         else if (pressedKeys.has('KeyR')) {
