@@ -2,13 +2,18 @@
 ADD NOW (HIGH PRIORITY): 
 - block breaking / grabbing => throwing
 - stunning || knockback when being attacked 
+-               scrolling pause screen (working on this one, dont feel like doin the rest)
+                    make a better pause background
+                    add scrolling animation (like items not in the center are small are more faded out)
+                    add center snapping 
 
 
 ADD LATER (LOWER PRIORITY):
 - menu screen to direct to main game 
 - character sprites 
--               scrolling pause screen (working on this one, dont feel like doin the rest)
-                    make a better pause background
+- more attack combo 
+    punching upper cut
+- combo extenders
 - circular projectile
 - add better fonts bro...
 
@@ -17,6 +22,7 @@ CONSIDERATIONS:
 - standing dashing||back-dashing w/ double press (maybe not neccesary with sliding tech)
 - reverse the combo for the projectile (maybe? )
 - add manual end timer button 
+- ability for players to change what controls they use (not sure at ALL how id do this one)
 
 
 

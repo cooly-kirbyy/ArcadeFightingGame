@@ -279,7 +279,7 @@ canvas {                /*centering canvas*/
     height: 150px;
     background-color:rgb(0, 0, 255);
     margin-right: 20px;
-    margin-left: 20px; 
+    margin-left: 300px; 
 
     flex-shrink: 0;
 }
@@ -297,7 +297,7 @@ canvas {                /*centering canvas*/
     height: 150px;
     border: 3px solid blueviolet;
     background-color:rgb(138, 43, 226);
-    margin-right: 20px;
+    margin-right: 300px;
     margin-left: 20px;
 
     flex-shrink: 0;
