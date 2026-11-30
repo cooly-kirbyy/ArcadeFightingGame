@@ -1,6 +1,5 @@
 
 ADD NOW (HIGH PRIORITY): 
-- add crouching slide cooldown
 - block breaking / grabbing => throwing
 - stunning || knockback when being attacked 
 
@@ -8,7 +7,9 @@ ADD NOW (HIGH PRIORITY):
 ADD LATER (LOWER PRIORITY):
 - menu screen to direct to main game 
 - character sprites 
-- scrolling pause screen
+- scrolling pause screen (working on this one, dont feel like doin the rest)
+- circular projectile
+- add better fonts bro...
 
 
 CONSIDERATIONS: 
