@@ -7,7 +7,8 @@ ADD NOW (HIGH PRIORITY):
 ADD LATER (LOWER PRIORITY):
 - menu screen to direct to main game 
 - character sprites 
-- scrolling pause screen (working on this one, dont feel like doin the rest)
+-               scrolling pause screen (working on this one, dont feel like doin the rest)
+                    make a better pause background
 - circular projectile
 - add better fonts bro...
 
