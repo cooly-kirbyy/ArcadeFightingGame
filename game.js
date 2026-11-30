@@ -910,29 +910,33 @@ window.addEventListener('keydown', function(p){
     if (p2HealthPercent > 0) {
         // COMBINATIONS
         if (pressedKeys.has('ArrowRight') && pressedKeys.has('ArrowDown')) {
-            if (slideBoostCompletedTwo === false) {
+            const p2BoostPassed = Date.now() - p2LastSlideBoost
+            if (slideBoostCompletedTwo === false && p2BoostPassed >= 1000) {
                 playerTwoHeight(75)
                 playertwo.velocity.vxr = 10
+                p2LastSlideBoost = Date.now()
 
                 this.setTimeout(() => {
                 slideBoostCompletedTwo = true
                 }, 500)
-            }
-            if (slideBoostCompletedTwo === true) {
+            } else {
                 playertwo.velocity.vxr = 2.5
+                playerTwoHeight(75)
             }
         }
         else if (pressedKeys.has('ArrowLeft') && pressedKeys.has('ArrowDown')) {
-            if (slideBoostCompletedTwo === false) {
+            const p2BoostPassed = Date.now() - p2LastSlideBoost
+            if (slideBoostCompletedTwo === false && p2BoostPassed >= 1000) {
                 playerTwoHeight(75)
                 playertwo.velocity.vxl = -10
+                p2LastSlideBoost = Date.now()
 
                 this.setTimeout(() => {
                 slideBoostCompletedTwo = true
                 }, 500)
-            }
-            if (slideBoostCompletedTwo === true) {
+            } else {
                 playertwo.velocity.vxl = -2.5
+                playerTwoHeight(75)
             }
         }
             // projectile combo
