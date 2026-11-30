@@ -266,7 +266,9 @@ canvas {                /*centering canvas*/
     border: 1px solid black;
     display: flex;
     align-items: center;
-    overflow:auto;
+    
+    overflow-x: auto;
+    min-width: 0;
 }
 
 #first-content {
@@ -275,6 +277,8 @@ canvas {                /*centering canvas*/
     border: 3px solid blue;
     margin-right: 20px;
     margin-left: 20px; 
+
+    flex-shrink: 0;
 }
 #second-content {
     width: 500px;
@@ -282,6 +286,8 @@ canvas {                /*centering canvas*/
     border: 3px solid orange;
     margin-right: 20px;
     margin-left: 20px;
+
+    flex-shrink: 0;
 }
 #third-content {
     width: 500px; 
@@ -289,4 +295,6 @@ canvas {                /*centering canvas*/
     border: 3px solid blueviolet;
     margin-right: 20px;
     margin-left: 20px;
+
+    flex-shrink: 0;
 }
