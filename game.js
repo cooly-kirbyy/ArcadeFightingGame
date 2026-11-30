@@ -13,8 +13,6 @@ const playerTwoWin = document.getElementById('playeroneloss')
 const playerTie = document.getElementById('playertie')
 const tryAgainElement = document.getElementById('restart')
 
-const slidingPause = document.getElementById('scrolling-container')
-
 const healthMax = 100
 const blockMax = 12
 const grav = 0.4
@@ -32,7 +30,9 @@ let timerID
 
 let gameisover = false
 
-slidingPause.addEventListener('wheel', (skibidi) => {
+const slidingPause = document.querySelector('.scrolling-container')
+
+slidingPause.addEventListener(`wheel`, (skibidi) => {
     if (skibidi.deltaY !== 0 ) {
         skibidi.preventDefault()
         slidingPause.scrollLeft += skibidi.deltaY

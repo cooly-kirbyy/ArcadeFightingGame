@@ -277,7 +277,7 @@ canvas {                /*centering canvas*/
 #first-content {
     width: 400px;
     height: 150px;
-    border: 3px solid blue;
+    background-color:rgb(0, 0, 255);
     margin-right: 20px;
     margin-left: 20px; 
 
@@ -286,7 +286,7 @@ canvas {                /*centering canvas*/
 #second-content {
     width: 400px;
     height: 150px;
-    border: 3px solid orange;
+    background-color:rgb(255, 165, 0);
     margin-right: 20px;
     margin-left: 20px;
 
@@ -296,6 +296,7 @@ canvas {                /*centering canvas*/
     width: 400px; 
     height: 150px;
     border: 3px solid blueviolet;
+    background-color:rgb(138, 43, 226);
     margin-right: 20px;
     margin-left: 20px;
 
