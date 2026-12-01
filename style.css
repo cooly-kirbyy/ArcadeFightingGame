@@ -230,18 +230,7 @@ canvas {                /*centering canvas*/
     width: 100%;
     z-index: 25;
 
-    display: flex;
-    align-items: center;
 }
-
-/*#background{
-    position: absolute;
-    height: 100%;
-    width: 100%;
-    background-color: rgb(0, 0, 0);
-    opacity: 0.2;
-    z-index: 26;
-}*/
 
 #pause1 {
     position: absolute;
@@ -261,11 +250,14 @@ canvas {                /*centering canvas*/
 }
 
 .scrolling-container {
+    position: absolute;
     width: 100%;
-    height: 225px;
+    height: 75px;
     border: 1px solid black;
     display: flex;
     align-items: center;
+
+    top: 120px;
     
     overflow-x: auto;
     min-width: 0;
@@ -276,7 +268,7 @@ canvas {                /*centering canvas*/
 
 #first-content {
     width: 400px;
-    height: 150px;
+    height: 50px;
     background-color:rgb(0, 0, 255);
     margin-right: 20px;
     margin-left: 300px; 
@@ -285,7 +277,7 @@ canvas {                /*centering canvas*/
 }
 #second-content {
     width: 400px;
-    height: 150px;
+    height: 50px;
     background-color:rgb(255, 165, 0);
     margin-right: 20px;
     margin-left: 20px;
@@ -294,7 +286,7 @@ canvas {                /*centering canvas*/
 }
 #third-content {
     width: 400px; 
-    height: 150px;
+    height: 50px;
     border: 3px solid blueviolet;
     background-color:rgb(138, 43, 226);
     margin-right: 300px;
