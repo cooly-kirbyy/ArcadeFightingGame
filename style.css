@@ -239,6 +239,7 @@ canvas {                /*centering canvas*/
     left: 30px;
     top: 0px;
     z-index: 27;
+    opacity: 0; /* temporary */
 }
 #pause2 {
     position: absolute;
@@ -247,6 +248,7 @@ canvas {                /*centering canvas*/
     right: 30px;
     top: 0px;
     z-index: 27;
+    opacity: 0; /* temporary */
 }
 
 .scrolling-container {
