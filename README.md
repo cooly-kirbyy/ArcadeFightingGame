@@ -25,4 +25,4 @@ Player Two:
     Period: Kick
     Comma => L => Semicolon: Projectile Attack 
 
-![picture of the game running in browser](assets/for-readme/updated-proof3.png)
+![picture of the game running in browser](assets/for-readme/updated-proof4.png)
