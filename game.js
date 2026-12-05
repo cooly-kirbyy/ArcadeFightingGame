@@ -30,14 +30,31 @@ let timerID
 
 let gameisover = false
 
-const slidingPause = document.querySelector('.scrolling-container')
+const pauseMain = document.querySelector('.scrolling-container')
+const pausePlaceholderOne = document.getElementById('first-content')
+const pausePlaceholderTwo = document.getElementById('second-content')
+const pausePlaceholderThree = document.getElementById('third-content')
+const snapLocation = 300
 
-slidingPause.addEventListener(`wheel`, (skibidi) => {
-    if (skibidi.deltaY !== 0 ) {
-        skibidi.preventDefault()
-        slidingPause.scrollLeft += skibidi.deltaY
+pauseMain.addEventListener('scroll', () => {
+    const scrollAmount = pauseMain.scrollLeft // maybe rename
+    if (scrollAmount < snapLocation) {
+        const offset = scrollAmount + snapLocation
+        pausePlaceholderOne.style.transform = `translateX(${offset}px)`
+    } else {
+        pausePlaceholderOne.style.transform =  `translateX(0px)`
     }
 })
+
+// scrolling up on the pause screen translates to sideways movement
+pauseMain.addEventListener(`wheel`, (skibidi) => {
+    if (skibidi.deltaY !== 0 ) {
+        skibidi.preventDefault()
+        pauseMain.scrollLeft += skibidi.deltaY
+    }
+})
+
+
 
 function timerRun() {
     if (gameisover) return
