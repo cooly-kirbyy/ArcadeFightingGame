@@ -6,6 +6,7 @@ ADD NOW (HIGH PRIORITY):
                     make a better pause background
                     add scrolling animation (like items not in the center are small are more faded out)
                     add center snapping 
+                        get rid of the stuttering and more gentle ease in-out
 
 
 ADD LATER (LOWER PRIORITY):

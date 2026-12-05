@@ -273,8 +273,9 @@ canvas {                /*centering canvas*/
     height: 50px;
     background-color:rgb(0, 0, 255);
     margin-right: 20px;
-    /*margin-left: 300px; */
 
+    /*margin-left: 300px; */
+    transition: all 0.3s ease-in-out;
     flex-shrink: 0;
 }
 #second-content {
