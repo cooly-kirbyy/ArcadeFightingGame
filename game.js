@@ -34,7 +34,6 @@ const pauseMain = document.querySelector('.scrolling-container')
 const pausePlaceholderOne = document.getElementById('first-content')
 const pausePlaceholderTwo = document.getElementById('second-content')
 const pausePlaceholderThree = document.getElementById('third-content')
-const pauseElementGap = 20 // can change this
 const snapLocationOne = ((canvas.width - pausePlaceholderOne.offsetWidth) / 2)
 const snapLocationTwo = ((canvas.width - pausePlaceholderTwo.offsetWidth) / 2)
 const snapLocationThree = ((canvas.width - pausePlaceholderThree.offsetWidth) / 2)
@@ -45,8 +44,9 @@ pauseMain.addEventListener('scroll', () => {
     if (scrollAmount < snapLocationOne) { // for pauseElementOne 
         const offset = scrollAmount + snapLocationOne
         pausePlaceholderOne.style.transform = `translateX(${offset}px)`
-    } else {
-        pausePlaceholderOne.style.transform =  `translateX(0px)`
+    } else if (scrollAmount > snapLocationOne) { 
+        const offset = scrollAmount - (snapLocationOne / 2)
+        pausePlaceholderOne.style.transform =  `translateX(${offset}px)`
     }  
 
     if (scrollAmount < snapLocationTwo) { // for pauseElementTwo
@@ -54,11 +54,9 @@ pauseMain.addEventListener('scroll', () => {
         pausePlaceholderTwo.style.transform = `translateX(${offset}px)` 
     } else {
         if (scrollAmount > snapLocationTwo) { // for when i want orange to be centered
-            const offset = scrollAmount - (snapLocationTwo / 2) // + 150
+            const offset = scrollAmount - (snapLocationTwo / 2) 
             pausePlaceholderTwo.style.transform = `translateX(${offset}px)`
         }
-
-        /*pausePlaceholderTwo.style.transform = `translateX(0px) */
     }
 })
 
