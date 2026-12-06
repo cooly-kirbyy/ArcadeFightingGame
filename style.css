@@ -229,7 +229,6 @@ canvas {                /*centering canvas*/
     height: 100%;
     width: 100%;
     z-index: 25;
-
 }
 
 #pause1 {
@@ -297,5 +296,5 @@ canvas {                /*centering canvas*/
     margin-left: 20px;
 
     flex-shrink: 0;
-    visibility: hidden;
+    visibility: visible;
 }

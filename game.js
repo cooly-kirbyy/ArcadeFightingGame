@@ -33,31 +33,33 @@ let gameisover = false
 const pauseMain = document.querySelector('.scrolling-container')
 const pausePlaceholderOne = document.getElementById('first-content')
 const pausePlaceholderTwo = document.getElementById('second-content')
-const pausePlaceholderThree = document.getElementById('third-content')
 const snapLocationOne = ((canvas.width - pausePlaceholderOne.offsetWidth) / 2)
 const snapLocationTwo = ((canvas.width - pausePlaceholderTwo.offsetWidth) / 2)
-const snapLocationThree = ((canvas.width - pausePlaceholderThree.offsetWidth) / 2)
 
 pauseMain.addEventListener('scroll', () => {
     const scrollAmount = pauseMain.scrollLeft 
 
-    if (scrollAmount < snapLocationOne) { // for pauseElementOne 
+    // for pauseElementOne
+    if (scrollAmount < snapLocationOne) { 
         const offset = scrollAmount + snapLocationOne
-        pausePlaceholderOne.style.transform = `translateX(${offset}px)`
+        pausePlaceholderOne.style.transform = `translateX(${offset}px)` // when centering blue
     } else if (scrollAmount > snapLocationOne) { 
-        const offset = scrollAmount - (snapLocationOne / 2)
+        const offset = scrollAmount - (snapLocationOne / 2) // when centering orange
         pausePlaceholderOne.style.transform =  `translateX(${offset}px)`
     }  
 
-    if (scrollAmount < snapLocationTwo) { // for pauseElementTwo
-        const offset = scrollAmount + snapLocationTwo // when the blue one is centered? 
+    // for pauseElementTwo
+    if (scrollAmount < snapLocationTwo) { 
+        const offset = scrollAmount + snapLocationTwo  // when centering blue
         pausePlaceholderTwo.style.transform = `translateX(${offset}px)` 
     } else {
-        if (scrollAmount > snapLocationTwo) { // for when i want orange to be centered
-            const offset = scrollAmount - (snapLocationTwo / 2) 
-            pausePlaceholderTwo.style.transform = `translateX(${offset}px)`
+        if (scrollAmount > snapLocationTwo) { 
+            const offset = scrollAmount - (snapLocationTwo / 2) // when centering orange
+            pausePlaceholderTwo.style.transform = `translateX(${offset}px)` 
         }
     }
+
+    
 })
 
 // scrolling up on the pause screen translates to sideways movement

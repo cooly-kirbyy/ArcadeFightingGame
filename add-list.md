@@ -4,10 +4,7 @@ ADD NOW (HIGH PRIORITY):
 - stunning || knockback when being attacked 
 -               scrolling pause screen (working on this one, dont feel like doin the rest)
                     make a better pause background
-                    add scrolling animation (like items not in the center are small are more faded out)
-                    add center snapping 
-                        get rid of the stuttering and more gentle ease in-out
-
+                    add scrolling animation (like items not in the center are small are more faded out)                    
 
 ADD LATER (LOWER PRIORITY):
 - menu screen to direct to main game 
