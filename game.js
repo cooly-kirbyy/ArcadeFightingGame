@@ -35,7 +35,7 @@ const pauseElementOne = document.getElementById('first-content')
 const pauseElementTwo = document.getElementById('second-content')
 const playerPauseOne = document.getElementById('pause1')
 const playerPauseTwo = document.getElementById('pause2')
-const pauseContainer = document.querySelector('.pause-screen-container')
+const fadeout = document.getElementById('background')
 const snapLocationOne = ((canvas.width - pauseElementOne.offsetWidth) / 2)
 const snapLocationTwo = ((canvas.width - pauseElementTwo.offsetWidth) / 2)
 
@@ -51,6 +51,7 @@ window.addEventListener('keydown', (pause) => {
             pauseMain.classList.add('pause-reveal')
             pauseElementOne.classList.add('pause-reveal')
             pauseElementTwo.classList.add('pause-reveal')
+            fadeout.classList.add('pause-reveal')
             gamePaused = true
             pausedOne = true
         } else if (pause.key === 'Control') {
@@ -58,6 +59,7 @@ window.addEventListener('keydown', (pause) => {
             pauseMain.classList.add('pause-reveal')
             pauseElementOne.classList.add('pause-reveal')
             pauseElementTwo.classList.add('pause-reveal')
+            fadeout.classList.add('pause-reveal')
             gamePaused = true
             pausedTwo = true
         }
@@ -66,6 +68,7 @@ window.addEventListener('keydown', (pause) => {
             playerPauseOne.classList.remove('pause-reveal')
             pauseElementOne.classList.remove('pause-reveal')
             pauseElementTwo.classList.remove('pause-reveal')
+            fadeout.classList.remove('pause-reveal')
             pauseMain.classList.remove('pause-reveal')
             gamePaused = false
             pausedOne = false
@@ -76,6 +79,7 @@ window.addEventListener('keydown', (pause) => {
             pauseMain.classList.remove('pause-reveal')
             pauseElementOne.classList.remove('pause-reveal')
             pauseElementTwo.classList.remove('pause-reveal')
+            fadeout.classList.remove('pause-reveal')
             gamePaused = false
             pausedTwo = false
         }
