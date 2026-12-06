@@ -31,35 +31,62 @@ let timerID
 let gameisover = false
 
 const pauseMain = document.querySelector('.scrolling-container')
-const pausePlaceholderOne = document.getElementById('first-content')
-const pausePlaceholderTwo = document.getElementById('second-content')
-const snapLocationOne = ((canvas.width - pausePlaceholderOne.offsetWidth) / 2)
-const snapLocationTwo = ((canvas.width - pausePlaceholderTwo.offsetWidth) / 2)
+const pauseElementOne = document.getElementById('first-content')
+const pauseElementTwo = document.getElementById('second-content')
+const playerPauseOne = document.getElementById('pause1')
+const playerPauseTwo = document.getElementById('pause2')
+const pauseContainer = document.querySelector('.pause-screen-container')
+const snapLocationOne = ((canvas.width - pauseElementOne.offsetWidth) / 2)
+const snapLocationTwo = ((canvas.width - pauseElementTwo.offsetWidth) / 2)
 
+let pausedOne = false
+let pausedTwo = false
+
+window.addEventListener('keydown', (pause) => {
+    if (pausedOne === false && pausedTwo === false) {
+        if (pause.key === 'Escape') {
+            playerPauseOne.classList.add('pause-reveal')
+            pausedOne = true
+        } else if (pause.key === 'Control') {
+            playerPauseTwo.classList.add('pause-reveal')
+            pausedTwo = true
+        }
+    } else if (pausedOne === true && pausedTwo === false) {
+        if (pause.key === 'Escape') {
+            playerPauseOne.classList.remove('pause-reveal')
+            pausedOne = false
+        }
+    } else if (pausedOne === false && pausedTwo === true) {
+        if (pause.key === 'Control') {
+            playerPauseTwo.classList.remove('pause-reveal')
+            pausedTwo = false
+        }
+    }
+})
+
+// snapping scrolling logic
 pauseMain.addEventListener('scroll', () => {
     const scrollAmount = pauseMain.scrollLeft 
 
     // for pauseElementOne
     if (scrollAmount <= snapLocationOne) { 
-        const offset = scrollAmount + snapLocationOne
-        pausePlaceholderOne.style.transform = `translateX(${offset}px)` // when centering blue
+        const offset = scrollAmount + snapLocationOne 
+        pauseElementOne.style.transform = `translateX(${offset}px)` // when centering blue
     } else if (scrollAmount > snapLocationOne) { 
-        const offset = scrollAmount - (snapLocationOne / 2) // when centering orange
-        pausePlaceholderOne.style.transform =  `translateX(${offset}px)`
+        const offset = scrollAmount - (snapLocationOne / 2) - 200 // when centering orange
+        pauseElementOne.style.transform =  `translateX(${offset}px)`
     }  
 
     // for pauseElementTwo
     if (scrollAmount <= snapLocationTwo) { 
-        const offset = scrollAmount + snapLocationTwo  // when centering blue
-        pausePlaceholderTwo.style.transform = `translateX(${offset}px)` 
+        const offset = scrollAmount + snapLocationTwo + 200  // when centering blue
+        pauseElementTwo.style.transform = `translateX(${offset}px)` 
     } else {
         if (scrollAmount > snapLocationTwo) { 
             const offset = scrollAmount - (snapLocationTwo / 2) // when centering orange
-            pausePlaceholderTwo.style.transform = `translateX(${offset}px)` 
+            pauseElementTwo.style.transform = `translateX(${offset}px)` 
         }
     }
-
-    
 })
 
 // scrolling up on the pause screen translates to sideways movement
@@ -69,7 +96,6 @@ pauseMain.addEventListener(`wheel`, (skibidi) => {
         pauseMain.scrollLeft += skibidi.deltaY
     }
 })
-
 
 
 function timerRun() {

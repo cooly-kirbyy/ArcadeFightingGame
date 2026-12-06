@@ -229,6 +229,11 @@ canvas {                /*centering canvas*/
     height: 100%;
     width: 100%;
     z-index: 25;
+
+    visibility: hidden;
+}
+.pause-screen-container.pause-reveal {
+    visibility: visible;
 }
 
 #pause1 {
@@ -238,7 +243,13 @@ canvas {                /*centering canvas*/
     left: 30px;
     top: 0px;
     z-index: 27;
+
+    visibility: hidden;
 }
+#pause1.pause-reveal { 
+    visibility: visible;
+}
+
 #pause2 {
     position: absolute;
     font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
@@ -246,13 +257,17 @@ canvas {                /*centering canvas*/
     right: 30px;
     top: 0px;
     z-index: 27;
+
+    visibility: hidden;
+}
+#pause2.pause-reveal { 
+    visibility: visible;
 }
 
 .scrolling-container {
     position: absolute;
     width: 100%;
     height: 300px;
-    border: 1px solid black;
     background-color:rgb(0, 0, 0);
     display: flex;
     align-items: center;
@@ -261,6 +276,11 @@ canvas {                /*centering canvas*/
     
     overflow-x: auto;
     min-width: 0;
+
+    visibility: hidden;
+}
+.scrolling-container.pause-reveal {
+    visibility: visible;
 }
 .scrolling-container::-webkit-scrollbar {
     display: none;
@@ -275,7 +295,12 @@ canvas {                /*centering canvas*/
 
     transition: all 0.3s ease-in-out;
     flex-shrink: 0;
+    visibility: hidden;
 }
+#first-content.pause-reveal {
+    visibility: visible;
+}
+
 #second-content {
     width: 400px;
     height: 200px;
@@ -285,6 +310,10 @@ canvas {                /*centering canvas*/
 
     transition: all 0.3s ease-in-out;
     flex-shrink: 0;
+    visibility: hidden;
+}
+#second-content.pause-reveal {
+    visibility: visible;
 }
 #invisible-content {  /* added to allow for scrolling*/
     width: 400px; 
@@ -296,4 +325,8 @@ canvas {                /*centering canvas*/
 
     flex-shrink: 0;
     visibility: hidden;
+}
+
+.pause-reveal { 
+    visibility: visible;
 }
