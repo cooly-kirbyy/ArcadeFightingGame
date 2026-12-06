@@ -309,10 +309,12 @@ canvas {                /*centering canvas*/
 
     transition: all 0.3s ease-in-out;
     flex-shrink: 0;
-    visibility: hidden;
+    opacity: 0;
+    pointer-events: none;
 }
-#first-content.pause-reveal {
-    visibility: visible;
+#first-content.pause-element-reveal {
+    opacity: 1;
+    pointer-events: auto;
 }
 
 #second-content {
@@ -324,10 +326,12 @@ canvas {                /*centering canvas*/
 
     transition: all 0.3s ease-in-out;
     flex-shrink: 0;
-    visibility: hidden;
+    opacity: 0;
+    pointer-events: none;
 }
-#second-content.pause-reveal {
-    visibility: visible;
+#second-content.pause-element-reveal {
+    opacity: 1;
+    pointer-events: auto;
 }
 #invisible-content {  /* added to allow for scrolling*/
     width: 400px; 
@@ -343,4 +347,8 @@ canvas {                /*centering canvas*/
 
 .pause-reveal { 
     visibility: visible;
+}
+.pause-element-reveal {
+    opacity: 1;
+    pointer-events: auto;
 }

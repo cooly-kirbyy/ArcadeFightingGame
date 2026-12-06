@@ -49,16 +49,16 @@ window.addEventListener('keydown', (pause) => {
         if (pause.key === 'Escape') {
             playerPauseOne.classList.add('pause-reveal')
             pauseMain.classList.add('pause-reveal')
-            pauseElementOne.classList.add('pause-reveal')
-            pauseElementTwo.classList.add('pause-reveal')
+            pauseElementOne.classList.add('pause-element-reveal')
+            pauseElementTwo.classList.add('pause-element-reveal')
             fadeout.classList.add('pause-reveal')
             gamePaused = true
             pausedOne = true
         } else if (pause.key === 'Control') {
             playerPauseTwo.classList.add('pause-reveal')
             pauseMain.classList.add('pause-reveal')
-            pauseElementOne.classList.add('pause-reveal')
-            pauseElementTwo.classList.add('pause-reveal')
+            pauseElementOne.classList.add('pause-element-reveal')
+            pauseElementTwo.classList.add('pause-element-reveal')
             fadeout.classList.add('pause-reveal')
             gamePaused = true
             pausedTwo = true
@@ -66,8 +66,8 @@ window.addEventListener('keydown', (pause) => {
     } else if (pausedOne === true && pausedTwo === false) { // allows for playerone to unpause
         if (pause.key === 'Escape') {
             playerPauseOne.classList.remove('pause-reveal')
-            pauseElementOne.classList.remove('pause-reveal')
-            pauseElementTwo.classList.remove('pause-reveal')
+            pauseElementOne.classList.remove('pause-element-reveal')
+            pauseElementTwo.classList.remove('pause-element-reveal')
             fadeout.classList.remove('pause-reveal')
             pauseMain.classList.remove('pause-reveal')
             gamePaused = false
@@ -77,8 +77,8 @@ window.addEventListener('keydown', (pause) => {
         if (pause.key === 'Control') {
             playerPauseTwo.classList.remove('pause-reveal')
             pauseMain.classList.remove('pause-reveal')
-            pauseElementOne.classList.remove('pause-reveal')
-            pauseElementTwo.classList.remove('pause-reveal')
+            pauseElementOne.classList.remove('pause-element-reveal')
+            pauseElementTwo.classList.remove('pause-element-reveal')
             fadeout.classList.remove('pause-reveal')
             gamePaused = false
             pausedTwo = false
