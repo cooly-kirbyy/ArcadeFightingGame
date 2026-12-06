@@ -43,22 +43,34 @@ let pausedOne = false
 let pausedTwo = false
 
 window.addEventListener('keydown', (pause) => {
-    if (pausedOne === false && pausedTwo === false) {
+    if (pausedOne === false && pausedTwo === false) { // allows for either player to pause
         if (pause.key === 'Escape') {
             playerPauseOne.classList.add('pause-reveal')
+            pauseMain.classList.add('pause-reveal')
+            pauseElementOne.classList.add('pause-reveal')
+            pauseElementTwo.classList.add('pause-reveal')
             pausedOne = true
         } else if (pause.key === 'Control') {
             playerPauseTwo.classList.add('pause-reveal')
+            pauseMain.classList.add('pause-reveal')
+            pauseElementOne.classList.add('pause-reveal')
+            pauseElementTwo.classList.add('pause-reveal')
             pausedTwo = true
         }
-    } else if (pausedOne === true && pausedTwo === false) {
+    } else if (pausedOne === true && pausedTwo === false) { // allows for playerone to unpause
         if (pause.key === 'Escape') {
             playerPauseOne.classList.remove('pause-reveal')
+            pauseElementOne.classList.remove('pause-reveal')
+            pauseElementTwo.classList.remove('pause-reveal')
+            pauseMain.classList.remove('pause-reveal')
             pausedOne = false
         }
-    } else if (pausedOne === false && pausedTwo === true) {
+    } else if (pausedOne === false && pausedTwo === true) { // allows for playertwo to unpause
         if (pause.key === 'Control') {
             playerPauseTwo.classList.remove('pause-reveal')
+            pauseMain.classList.remove('pause-reveal')
+            pauseElementOne.classList.remove('pause-reveal')
+            pauseElementTwo.classList.remove('pause-reveal')
             pausedTwo = false
         }
     }
