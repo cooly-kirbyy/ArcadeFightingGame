@@ -160,6 +160,7 @@ function timerRun() {
 }
 timerRun()
 
+
 class spriteONE {
     constructor({position, velocity, currentJumps = 0, jumpMax = 2}) {
         this.position = position
@@ -259,10 +260,12 @@ class spriteONE {
     
     update() {
         this.draw()
+        if (!gamePaused) {
         this.position.x += this.velocity.vxl
-        this.position.x += this.velocity.vxr
+        this.position.x += this.velocity.vxr  
+        }
 
-        if (!this.projectilePlayerHold) {
+        if (!this.projectilePlayerHold && !gamePaused) {
         this.position.y += this.velocity.vy
         this.position.y += this.velocity.vy
         }
@@ -282,7 +285,7 @@ class spriteONE {
         if (this.position.y + this.height + this.velocity.vy >= canvas.height) {
             this.velocity.vy = 0 
             this.currentJumps = 0
-        } else if (!this.projectilePlayerHold) {
+        } else if (!this.projectilePlayerHold && !gamePaused) {
             this.velocity.vy += grav
         } 
 
@@ -343,8 +346,6 @@ class spriteONE {
         }, 300)
     }
 }
-
-
 
 class spriteTWO {
     constructor({position, velocity, currentJumps = 0, jumpMax = 2}) {
@@ -444,10 +445,12 @@ class spriteTWO {
 
     update() {
         this.draw()
+        if (!gamePaused) {
         this.position.x += this.velocity.vxl
-        this.position.x += this.velocity.vxr
+        this.position.x += this.velocity.vxr   
+        }
 
-        if (!this.projectilePlayerHold) {
+        if (!this.projectilePlayerHold && !gamePaused) {
         this.position.y += this.velocity.vy
         this.position.y += this.velocity.vy
         }
@@ -467,7 +470,7 @@ class spriteTWO {
         if (this.position.y + this.height + this.velocity.vy >= canvas.height) {
             this.velocity.vy = 0 
             this.currentJumps = 0
-        } else if (!this.projectilePlayerHold) {
+        } else if (!this.projectilePlayerHold && !gamePaused) {
             this.velocity.vy += grav
         } 
 
@@ -636,7 +639,7 @@ function animateFrames() {
         && playerone.punchAttackHitBox.position.y + playerone.punchAttackHitBox.height >= playertwo.position.y
         && playerone.punchAttackHitBox.position.y <= playertwo.position.y + playertwo.height
         && playerone.punchActive && timer > 0 && p1HealthPercent > 0
-        && !playerone.punchAlreadyHit) { // RIGHT FACING
+        && !playerone.punchAlreadyHit && !gamePaused) { // RIGHT FACING
             if (playertwo.blockActive === true) {
                 p2damage += (6 * .3)
                 p2BlockRemaining = Math.max(0, p2BlockRemaining - 1)
@@ -653,7 +656,7 @@ function animateFrames() {
         && playerone.punchAttackHitBox.position.y + playerone.punchAttackHitBox.height >= playertwo.position.y
         && playerone.punchAttackHitBox.position.y <= playertwo.position.y + playertwo.height
         && playerone.punchActive && timer > 0 && p1HealthPercent > 0
-        && !playerone.punchAlreadyHit) { // LEFT FACING 
+        && !playerone.punchAlreadyHit && !gamePaused) { // LEFT FACING 
             if (playertwo.blockActive === true) {
                 p2damage += (6 * .3)
                 p2BlockRemaining = Math.max(0, p2BlockRemaining - 1)
@@ -671,7 +674,7 @@ function animateFrames() {
         && playerone.kickAttackHitBox.position.y + playerone.kickAttackHitBox.height >= playertwo.position.y
         && playerone.kickAttackHitBox.position.y <= playertwo.position.y + playertwo.height
         && playerone.kickActive && timer > 0 && p1HealthPercent > 0
-        && !playerone.kickAlreadyHit) { // RIGHT FACING
+        && !playerone.kickAlreadyHit && !gamePaused) { // RIGHT FACING
             if (playertwo.blockActive === true) {
                 p2damage += (9 * .3)
                 p2BlockRemaining = Math.max(0, p2BlockRemaining - 2)
@@ -688,7 +691,7 @@ function animateFrames() {
         && playerone.kickAttackHitBox.position.y + playerone.kickAttackHitBox.height >= playertwo.position.y
         && playerone.kickAttackHitBox.position.y <= playertwo.position.y + playertwo.height
         && playerone.kickActive && timer > 0 && p1HealthPercent > 0
-        && !playerone.kickAlreadyHit) { // LEFT FACING
+        && !playerone.kickAlreadyHit && !gamePaused) { // LEFT FACING
             if (playertwo.blockActive === true) {
                 p2damage += (9 * .3)
                 p2BlockRemaining = Math.max(0, p2BlockRemaining - 2)
@@ -705,7 +708,7 @@ function animateFrames() {
         && playerone.projAttackHitbox.position.x + playerone.projAttackHitbox.width >= playertwo.position.x
         && playerone.projAttackHitbox.position.y + playerone.projAttackHitbox.height >= playertwo.position.y
         && playerone.projAttackHitbox.position.y <= playertwo.position.y + playertwo.height
-        && playerone.projectileActive && p1HealthPercent > 0) { // LEFT FACING
+        && playerone.projectileActive && p1HealthPercent > 0 && !gamePaused) { // LEFT FACING
             playerone.projectileActive = false
             if (timer > 0) {
                 if (playertwo.blockActive === true) {
@@ -722,7 +725,7 @@ function animateFrames() {
         && playerone.projAttackHitbox.position.x <= playertwo.position.x + playertwo.width
         && playerone.projAttackHitbox.position.y + playerone.projAttackHitbox.height >= playertwo.position.y
         && playerone.projAttackHitbox.position.y <= playertwo.position.y + playertwo.height
-        && playerone.projectileActive && p1HealthPercent > 0) { // RIGHT FACING
+        && playerone.projectileActive && p1HealthPercent > 0 && !gamePaused) { // RIGHT FACING
             playerone.projectileActive = false
             if (timer > 0) {
                 if (playertwo.blockActive === true) {
@@ -743,7 +746,7 @@ function animateFrames() {
         && playertwo.punchAttackHitBox.position.y + playertwo.punchAttackHitBox.height >= playerone.position.y
         && playertwo.punchAttackHitBox.position.y <= playerone.position.y + playerone.height
         && playertwo.punchActive && timer > 0 && p2HealthPercent > 0
-        && !playertwo.punchAlreadyHit) { // LEFT FACING
+        && !playertwo.punchAlreadyHit && !gamePaused) { // LEFT FACING
 
             if (playerone.blockActive === true) { 
                 p1damage += (6 * .3)
@@ -763,7 +766,7 @@ function animateFrames() {
         && playertwo.punchAttackHitBox.position.y + playertwo.punchAttackHitBox.height >= playerone.position.y
         && playertwo.punchAttackHitBox.position.y <= playerone.position.y + playerone.height
         && playertwo.punchActive && timer > 0 && p2HealthPercent > 0
-        && !playertwo.punchAlreadyHit) { // RIGHT FACING
+        && !playertwo.punchAlreadyHit && !gamePaused) { // RIGHT FACING
             if (playerone.blockActive === true) {
                 p1damage += (6 * .3)
                 p1BlockRemaining = Math.max(0, p1BlockRemaining - 1)
@@ -783,7 +786,7 @@ function animateFrames() {
         && playertwo.kickAttackHitBox.position.y + playertwo.kickAttackHitBox.height >= playerone.position.y
         && playertwo.kickAttackHitBox.position.y <= playerone.position.y + playerone.height
         && playertwo.kickActive && timer > 0 && p2HealthPercent > 0
-        && !playertwo.kickAlreadyHit) { // LEFT FACING
+        && !playertwo.kickAlreadyHit && !gamePaused) { // LEFT FACING
             if (playerone.blockActive === true) {
                 p1damage += (9 * .3)
                 p1BlockRemaining = Math.max(0, p1BlockRemaining - 2)
@@ -802,7 +805,7 @@ function animateFrames() {
         && playertwo.kickAttackHitBox.position.y + playertwo.kickAttackHitBox.height >= playerone.position.y
         && playertwo.kickAttackHitBox.position.y <= playerone.position.y + playerone.height
         && playertwo.kickActive && timer > 0 && p2HealthPercent > 0
-        && !playertwo.kickAlreadyHit) { // RIGHT FACING
+        && !playertwo.kickAlreadyHit && !gamePaused) { // RIGHT FACING
             if (playerone.blockActive === true) {
                 p1damage += (9 * .3)
                 p1BlockRemaining = Math.max(0, p1BlockRemaining - 2)
@@ -821,7 +824,7 @@ function animateFrames() {
         && playertwo.position.x + playertwo.width <= playerone.position.x + playerone.width
         && playertwo.projAttackHitbox.position.y + playertwo.projAttackHitbox.height >= playerone.position.y
         && playertwo.projAttackHitbox.position.y <= playerone.position.y + playerone.height
-        && playertwo.projectileActive && p2HealthPercent > 0 ) { // RIGHT FACING
+        && playertwo.projectileActive && p2HealthPercent > 0 && !gamePaused) { // RIGHT FACING
             playertwo.projectileActive = false
             if (timer > 0) {
                 if (playerone.blockActive === true) {
@@ -841,7 +844,7 @@ function animateFrames() {
         && playertwo.projAttackHitbox.position.x + playertwo.projAttackHitbox.width <= playerone.position.x + playerone.width
         && playertwo.projAttackHitbox.position.y + playertwo.projAttackHitbox.height >= playerone.position.y
         && playertwo.projAttackHitbox.position.y <= playerone.position.y + playerone.height
-        && playertwo.projectileActive && p2HealthPercent > 0) { // LEFT FACING
+        && playertwo.projectileActive && p2HealthPercent > 0 && !gamePaused) { // LEFT FACING
             playertwo.projectileActive = false
             if (timer > 0) {
                 if (playerone.blockActive === true) {
