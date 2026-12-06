@@ -40,7 +40,7 @@ pauseMain.addEventListener('scroll', () => {
     const scrollAmount = pauseMain.scrollLeft 
 
     // for pauseElementOne
-    if (scrollAmount < snapLocationOne) { 
+    if (scrollAmount <= snapLocationOne) { 
         const offset = scrollAmount + snapLocationOne
         pausePlaceholderOne.style.transform = `translateX(${offset}px)` // when centering blue
     } else if (scrollAmount > snapLocationOne) { 
@@ -49,7 +49,7 @@ pauseMain.addEventListener('scroll', () => {
     }  
 
     // for pauseElementTwo
-    if (scrollAmount < snapLocationTwo) { 
+    if (scrollAmount <= snapLocationTwo) { 
         const offset = scrollAmount + snapLocationTwo  // when centering blue
         pausePlaceholderTwo.style.transform = `translateX(${offset}px)` 
     } else {
