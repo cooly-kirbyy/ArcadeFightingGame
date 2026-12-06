@@ -41,7 +41,9 @@ const snapLocationTwo = ((canvas.width - pauseElementTwo.offsetWidth) / 2)
 
 let pausedOne = false
 let pausedTwo = false
+let gamePaused = false
 
+// pause screen toggling
 window.addEventListener('keydown', (pause) => {
     if (pausedOne === false && pausedTwo === false) { // allows for either player to pause
         if (pause.key === 'Escape') {
@@ -49,12 +51,14 @@ window.addEventListener('keydown', (pause) => {
             pauseMain.classList.add('pause-reveal')
             pauseElementOne.classList.add('pause-reveal')
             pauseElementTwo.classList.add('pause-reveal')
+            gamePaused = true
             pausedOne = true
         } else if (pause.key === 'Control') {
             playerPauseTwo.classList.add('pause-reveal')
             pauseMain.classList.add('pause-reveal')
             pauseElementOne.classList.add('pause-reveal')
             pauseElementTwo.classList.add('pause-reveal')
+            gamePaused = true
             pausedTwo = true
         }
     } else if (pausedOne === true && pausedTwo === false) { // allows for playerone to unpause
@@ -63,6 +67,7 @@ window.addEventListener('keydown', (pause) => {
             pauseElementOne.classList.remove('pause-reveal')
             pauseElementTwo.classList.remove('pause-reveal')
             pauseMain.classList.remove('pause-reveal')
+            gamePaused = false
             pausedOne = false
         }
     } else if (pausedOne === false && pausedTwo === true) { // allows for playertwo to unpause
@@ -71,6 +76,7 @@ window.addEventListener('keydown', (pause) => {
             pauseMain.classList.remove('pause-reveal')
             pauseElementOne.classList.remove('pause-reveal')
             pauseElementTwo.classList.remove('pause-reveal')
+            gamePaused = false
             pausedTwo = false
         }
     }
@@ -115,7 +121,7 @@ function timerRun() {
     const {p2HealthPercent, p1HealthPercent} = healthCalc()
 
     timerID = setTimeout(timerRun, 1000)
-    if (timer > 0) {
+    if (timer > 0 && !gamePaused) {
         timer--
         document.getElementById('timer').textContent = `${timer}`
     }
