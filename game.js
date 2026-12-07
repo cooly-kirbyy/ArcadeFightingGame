@@ -36,6 +36,11 @@ const pauseElementTwo = document.getElementById('second-content')
 const playerPauseOne = document.getElementById('pause1')
 const playerPauseTwo = document.getElementById('pause2')
 const fadeout = document.getElementById('background')
+
+const playerOnePauseControls = document.getElementById('player-one-controls')
+const playerTwoPauseControls = document.getElementById('player-two-controls')
+const playerOneButtonConfig = document.getElementById('player-one-config')
+const playerTwoButtonConfig = document.getElementById('player-two-config')
 const snapLocationOne = ((canvas.width - pauseElementOne.offsetWidth) / 2)
 const snapLocationTwo = ((canvas.width - pauseElementTwo.offsetWidth) / 2)
 
@@ -49,27 +54,34 @@ window.addEventListener('keydown', (pause) => {
         if (pause.key === 'Escape') {
             playerPauseOne.classList.add('pause-reveal')
             pauseMain.classList.add('pause-reveal')
+            playerOnePauseControls.classList.add('pause-reveal')
+            fadeout.classList.add('pause-reveal')
+
             pauseElementOne.classList.add('pause-element-reveal')
             pauseElementTwo.classList.add('pause-element-reveal')
-            fadeout.classList.add('pause-reveal')
             gamePaused = true
             pausedOne = true
         } else if (pause.key === 'Control') {
             playerPauseTwo.classList.add('pause-reveal')
             pauseMain.classList.add('pause-reveal')
+            fadeout.classList.add('pause-reveal')
+            playerTwoPauseControls.classList.add('pause-reveal')
+
             pauseElementOne.classList.add('pause-element-reveal')
             pauseElementTwo.classList.add('pause-element-reveal')
-            fadeout.classList.add('pause-reveal')
+
             gamePaused = true
             pausedTwo = true
         }
     } else if (pausedOne === true && pausedTwo === false) { // allows for playerone to unpause
         if (pause.key === 'Escape') {
             playerPauseOne.classList.remove('pause-reveal')
-            pauseElementOne.classList.remove('pause-element-reveal')
-            pauseElementTwo.classList.remove('pause-element-reveal')
+            playerOnePauseControls.remove('pause-reveal')
             fadeout.classList.remove('pause-reveal')
             pauseMain.classList.remove('pause-reveal')
+
+            pauseElementOne.classList.remove('pause-element-reveal')
+            pauseElementTwo.classList.remove('pause-element-reveal')
             gamePaused = false
             pausedOne = false
         }
@@ -77,9 +89,11 @@ window.addEventListener('keydown', (pause) => {
         if (pause.key === 'Control') {
             playerPauseTwo.classList.remove('pause-reveal')
             pauseMain.classList.remove('pause-reveal')
+            playerTwoPauseControls.remove('pause-reveal')
+            fadeout.classList.remove('pause-reveal')
+
             pauseElementOne.classList.remove('pause-element-reveal')
             pauseElementTwo.classList.remove('pause-element-reveal')
-            fadeout.classList.remove('pause-reveal')
             gamePaused = false
             pausedTwo = false
         }
