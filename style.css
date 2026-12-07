@@ -250,14 +250,34 @@ canvas {                /*centering canvas*/
     visibility: visible;
 }
 
-#pause1 {
+.pause-text-align {
     position: absolute;
+    top: 120px;
+    height: 40px;
+    width: 600px;
+    z-index: 26;
+    border: 2px solid red;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    box-sizing: border-box;
+
+    visibility: visible; /* for testing right now*/
+}
+
+#pause1 {
+    /*position: absolute;*/
+    /* left: 400px;
+    top: 125px; */
     font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
     font-size: 30px;
     color:rgb(255, 255, 255);
-    left: 400px;
-    top: 125px;
-    z-index: 27;
+    z-index: 29;
+    border: 1px solid red;
+
+    width: 100%;
+    text-align: center;
 
     visibility: hidden;
 }
@@ -266,15 +286,15 @@ canvas {                /*centering canvas*/
 }
 
 #pause2 {
-    position: absolute;
+    /*position: absolute; */
     font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
     font-size: 30px;
     color:rgb(255, 255, 255);
-    right: 400px;
-    top: 125px;
-    z-index: 27;
+   /* right: 400px;
+    top: 125px; */
+    z-index: 50;
 
-    visibility: hidden;
+    visibility: visible;
 }
 #pause2.pause-reveal { 
     visibility: visible;
