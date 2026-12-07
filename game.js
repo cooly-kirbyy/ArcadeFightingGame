@@ -54,19 +54,30 @@ window.addEventListener('keydown', (pause) => {
         if (pause.key === 'Escape') {
             playerPauseOne.classList.add('pause-reveal')
             pauseMain.classList.add('pause-reveal')
-            playerOnePauseControls.classList.add('pause-reveal')
             fadeout.classList.add('pause-reveal')
 
+            playerOnePauseControls.style.visibility = 'visible'
+            playerOnePauseControls.style.display = 'block'
+            playerOneButtonConfig.style.visibility = 'visible'
+            playerOneButtonConfig.style.display = 'block'
+ 
             pauseElementOne.classList.add('pause-element-reveal')
             pauseElementTwo.classList.add('pause-element-reveal')
             gamePaused = true
             pausedOne = true
+
+            console.log(playerOnePauseControls.checkVisibility())
+            console.log(playerPauseOne.checkVisibility())
         } else if (pause.key === 'Control') {
             playerPauseTwo.classList.add('pause-reveal')
             pauseMain.classList.add('pause-reveal')
             fadeout.classList.add('pause-reveal')
-            playerTwoPauseControls.classList.add('pause-reveal')
 
+            playerTwoPauseControls.style.visibility = 'visible'
+            playerTwoPauseControls.style.display = 'block'
+            playerTwoButtonConfig.style.visibility = 'visible'
+            playerTwoButtonConfig.style.display = 'block'
+            
             pauseElementOne.classList.add('pause-element-reveal')
             pauseElementTwo.classList.add('pause-element-reveal')
 
@@ -76,9 +87,13 @@ window.addEventListener('keydown', (pause) => {
     } else if (pausedOne === true && pausedTwo === false) { // allows for playerone to unpause
         if (pause.key === 'Escape') {
             playerPauseOne.classList.remove('pause-reveal')
-            playerOnePauseControls.remove('pause-reveal')
             fadeout.classList.remove('pause-reveal')
             pauseMain.classList.remove('pause-reveal')
+
+            playerOnePauseControls.style.visibility = 'hidden'
+            playerOnePauseControls.style.display = 'none'
+            playerOneButtonConfig.style.visibility = 'hidden'
+            playerOneButtonConfig.style.display = 'none'
 
             pauseElementOne.classList.remove('pause-element-reveal')
             pauseElementTwo.classList.remove('pause-element-reveal')
@@ -89,8 +104,12 @@ window.addEventListener('keydown', (pause) => {
         if (pause.key === 'Control') {
             playerPauseTwo.classList.remove('pause-reveal')
             pauseMain.classList.remove('pause-reveal')
-            playerTwoPauseControls.remove('pause-reveal')
             fadeout.classList.remove('pause-reveal')
+
+            playerTwoPauseControls.style.visibility = 'hidden'
+            playerTwoPauseControls.style.display = 'none'
+            playerTwoButtonConfig.style.visibility = 'hidden'
+            playerTwoButtonConfig.style.display = 'none'
 
             pauseElementOne.classList.remove('pause-element-reveal')
             pauseElementTwo.classList.remove('pause-element-reveal')

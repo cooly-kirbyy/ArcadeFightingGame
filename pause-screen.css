@@ -109,23 +109,6 @@
     opacity: 1;
     pointer-events: auto;
 }
-    #player-one-controls {
-        visibility: hidden;
-        display: none;
-    }
-    #player-one-controls.pause-reveal {
-        visibility: visible;
-        display: block;
-    }
-    #player-two-controls {
-        visibility: hidden;
-        display: none;
-    }
-    #player-two-controls.pause-reveal {
-        visibility: visible;
-        display: block;
-    }
-
 
 #second-content {
     width: 400px;
