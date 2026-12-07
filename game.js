@@ -48,6 +48,16 @@ let pausedOne = false
 let pausedTwo = false
 let gamePaused = false
 
+playerOnePauseControls.style.visibility = 'hidden'
+playerOnePauseControls.style.display = 'none'
+playerTwoPauseControls.style.visibility = 'hidden'
+playerTwoPauseControls.style.display = 'none'
+
+playerOneButtonConfig.style.visibility = 'hidden'
+playerOneButtonConfig.style.display = 'none'
+playerTwoButtonConfig.style.visibility = 'hidden'
+playerTwoButtonConfig.style.display = 'none'
+
 // pause screen toggling
 window.addEventListener('keydown', (pause) => {
     if (pausedOne === false && pausedTwo === false) { // allows for either player to pause
