@@ -9,6 +9,7 @@ ADD NOW (HIGH PRIORITY):
                         - command list & button configuration & return to menu   
                     make a better pause background           
                     add scrolling animation (like items not in the center are small are more faded out)  
+                    elements lowkey aint completely center fix that (eventually...)
 
 ADD LATER (LOWER PRIORITY):
 - menu screen to direct to main game 
