@@ -38,7 +38,11 @@ const playerPauseTwo = document.getElementById('pause2')
 const fadeout = document.getElementById('background')
 
 const playerOnePauseControls = document.getElementById('player-one-controls')
+const p1PauseCtrlsLeft = document.getElementById('p1-half-left') 
+const p1PauseCtrlsRight = document.getElementById('p1-half-right')
 const playerTwoPauseControls = document.getElementById('player-two-controls')
+const p2PauseCtrlsLeft = document.getElementById('p2-half-left')
+const p2PauseCtrlsRight = document. getElementById('p2-half-right')
 const playerOneButtonConfig = document.getElementById('player-one-config')
 const playerTwoButtonConfig = document.getElementById('player-two-config')
 const snapLocationOne = ((canvas.width - pauseElementOne.offsetWidth) / 2)
@@ -50,8 +54,17 @@ let gamePaused = false
 
 playerOnePauseControls.style.visibility = 'hidden'
 playerOnePauseControls.style.display = 'none'
+    p1PauseCtrlsLeft.style.visibility = 'hidden' // left collumn
+        p1PauseCtrlsLeft.style.display = 'none'
+    p1PauseCtrlsRight.style.visibility = 'hidden' // right collumn 
+        p1PauseCtrlsRight.style.display = 'none'
+
 playerTwoPauseControls.style.visibility = 'hidden'
 playerTwoPauseControls.style.display = 'none'
+    p2PauseCtrlsLeft.style.visibility = 'hidden' // left collumn
+        p2PauseCtrlsLeft.style.display = 'none'
+    p2PauseCtrlsRight.style.visibility = 'hidden' // right collumn
+        p2PauseCtrlsRight.style.display = 'none'
 
 playerOneButtonConfig.style.visibility = 'hidden'
 playerOneButtonConfig.style.display = 'none'
@@ -68,6 +81,10 @@ window.addEventListener('keydown', (pause) => {
 
             playerOnePauseControls.style.visibility = 'visible'
             playerOnePauseControls.style.display = 'block'
+                p1PauseCtrlsLeft.style.visibility = 'visible' // left column
+                p1PauseCtrlsLeft.style.display = 'block'
+                p1PauseCtrlsRight.style.visibility = 'visible' // right column
+                p1PauseCtrlsRight.style.display = 'block'
             playerOneButtonConfig.style.visibility = 'visible'
             playerOneButtonConfig.style.display = 'block'
  
@@ -85,6 +102,10 @@ window.addEventListener('keydown', (pause) => {
 
             playerTwoPauseControls.style.visibility = 'visible'
             playerTwoPauseControls.style.display = 'block'
+                p2PauseCtrlsLeft.style.visibility = 'visible' // left column
+                p2PauseCtrlsLeft.style.display = 'block'
+                p2PauseCtrlsRight.style.visibility = 'visible' // right column 
+                p2PauseCtrlsRight.style.display = 'block'
             playerTwoButtonConfig.style.visibility = 'visible'
             playerTwoButtonConfig.style.display = 'block'
             
@@ -102,6 +123,10 @@ window.addEventListener('keydown', (pause) => {
 
             playerOnePauseControls.style.visibility = 'hidden'
             playerOnePauseControls.style.display = 'none'
+                p1PauseCtrlsLeft.style.visibility = 'hidden' //left column
+                p1PauseCtrlsLeft.style.display = 'none'
+                p1PauseCtrlsRight.style.visibility = 'hidden' //right column 
+                p1PauseCtrlsRight.style.display = 'none'
             playerOneButtonConfig.style.visibility = 'hidden'
             playerOneButtonConfig.style.display = 'none'
 
@@ -118,6 +143,10 @@ window.addEventListener('keydown', (pause) => {
 
             playerTwoPauseControls.style.visibility = 'hidden'
             playerTwoPauseControls.style.display = 'none'
+                p2PauseCtrlsLeft.style.visibility = 'hidden' // left column
+                p2PauseCtrlsLeft.style.display = 'none' 
+                p2PauseCtrlsRight.style.visibility = 'hidden' // right column
+                p2PauseCtrlsLeft.style.display = 'none'
             playerTwoButtonConfig.style.visibility = 'hidden'
             playerTwoButtonConfig.style.display = 'none'
 
