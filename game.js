@@ -36,7 +36,7 @@ const pauseElementTwo = document.getElementById('second-content')
 const playerPauseOne = document.getElementById('pause1')
 const playerPauseTwo = document.getElementById('pause2')
 const fadeout = document.getElementById('background')
-const scrollingBg = document.querySelector('scrolling-bg-container')
+const scrollingBg = document.querySelector('.scrolling-bg-container')
 
 const playerOnePauseControls = document.getElementById('player-one-controls')
 const p1PauseCtrlsLeft = document.getElementById('p1-half-left') 
@@ -76,7 +76,7 @@ pauseMain.scrollLeft = snapLocationOne // pause menu starts on controls on first
 // pause screen toggling
 window.addEventListener('keydown', (pause) => {
     if (pause.key === 'Enter') {
-            console.log(scrollingBg.style.visibility)
+            console.log(getComputedStyle(scrollingBg).visibility)
     }
 
     if (pausedOne === false && pausedTwo === false) { // allows for either player to pause
