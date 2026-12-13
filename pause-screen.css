@@ -98,13 +98,12 @@
 
 .scrolling-bg-container { 
     position: absolute;
-    border: 5px solid hotpink;
-    background-color: blueviolet;
+    border: 3px solid hotpink;
     top: 120px;
     height: 300px;
     width: 100%;
     z-index: 30;
-    visibility: hidden;
+    visibility: visible;
 }
 
 #first-content {
