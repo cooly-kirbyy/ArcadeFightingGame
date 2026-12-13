@@ -74,8 +74,8 @@
     width: 100%;
     height: 300px;
     background-color:rgba(255, 136, 0, 0.964);
-    border-top: 2px solid rgb(255, 165, 0);
-    border-bottom: 2px solid rgb(255, 165, 0);
+    border-top: 2px solid rgb(255, 184, 53);
+    border-bottom: 2px solid rgb(255, 184, 53);
     box-shadow: 0 8px 12px 0px rgba(0, 0, 0, 0.8), 0 -8px 12px 0px rgba(0, 0, 0, 0.8);
     
     display: flex;
@@ -120,7 +120,7 @@
 
 #second-content {
     width: 400px;
-    height: 200px;
+    height: 250px;
     background-color:rgb(255, 165, 0);
     padding-right: 20px;
     padding-left: 20px;
@@ -190,10 +190,14 @@
     width: 200px;
     box-sizing: border-box;
     font-size: 15px;
+    color: white;
+    font-family: 'Share Tech Mono', monospace;
 }
 #p2-half-right { 
     width: 200px;
     padding-left: 10px;
     box-sizing: border-box;
     font-size: 15px;
+    color: white;
+    font-family: 'Share Tech Mono', monospace;
 }

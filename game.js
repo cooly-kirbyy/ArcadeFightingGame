@@ -70,6 +70,7 @@ playerOneButtonConfig.style.visibility = 'hidden'
 playerOneButtonConfig.style.display = 'none'
 playerTwoButtonConfig.style.visibility = 'hidden'
 playerTwoButtonConfig.style.display = 'none'
+pauseMain.scrollLeft = snapLocationOne // pause menu starts on controls on first open
 
 // pause screen toggling
 window.addEventListener('keydown', (pause) => {

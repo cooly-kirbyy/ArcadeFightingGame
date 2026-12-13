@@ -3,12 +3,10 @@ ADD NOW (HIGH PRIORITY):
 - block breaking / grabbing => throwing
 - stunning || knockback when being attacked 
 -               scrolling pause screen 
-                    make better scrolling container graphics
                     add different text content for each player who pauses
                         - command list & button configuration & return to menu   
-                    make a better pause background           
-                    add scrolling animation (like items not in the center are small are more faded out)  
-                    make it so when pause screen first loads, its not tg
+                    add scrolling animation (like items not in the center are small are more faded out)  (maybe)
+                    make it so when pause screen first loads, its not tg (not sure if possible)
 
 ADD LATER (LOWER PRIORITY):
 - menu screen to direct to main game 
