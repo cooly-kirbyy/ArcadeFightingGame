@@ -158,8 +158,31 @@
 #p1-half-left {
     width: 200px;
     box-sizing: border-box;
+    font-size: 15px;
 }
 #p1-half-right {
     width: 200px;
+    padding-left: 10px;
     box-sizing: border-box;
+    font-size: 15px;
+}
+
+#player-two-controls {
+    height: 100%;
+    width: 100%;
+    display: flex !important;
+    flex-direction: row;
+}
+#p2-half-left {
+    width: 200px;
+    box-sizing: border-box;
+    font-size: 15px;
+    border: 1px solid lightseagreen;
+}
+#p2-half-right { 
+    width: 200px;
+    padding-left: 10px;
+    box-sizing: border-box;
+    font-size: 15px;
+    border: 1px solid brown;
 }
