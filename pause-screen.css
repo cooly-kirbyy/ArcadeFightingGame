@@ -96,15 +96,15 @@
     display: none;
 }
 
-.scrolling-bg-container { 
+/*.scrolling-bg-container { 
     position: absolute;
     border: 3px solid hotpink;
     top: 120px;
     height: 300px;
     width: 100%;
-    z-index: 30;
-    visibility: visible;
-}
+    z-index: 23;
+    visibility: hidden;
+}*/
 
 #first-content {
     width: 400px;

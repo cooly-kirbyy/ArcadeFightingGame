@@ -72,18 +72,17 @@ playerOneButtonConfig.style.display = 'none'
 playerTwoButtonConfig.style.visibility = 'hidden'
 playerTwoButtonConfig.style.display = 'none'
 pauseMain.scrollLeft = snapLocationOne // pause menu starts on controls on first open
+scrollingBg.style.visibility = 'hidden'
 
 // pause screen toggling
 window.addEventListener('keydown', (pause) => {
-    if (pause.key === 'Enter') {
-            console.log(getComputedStyle(scrollingBg).visibility)
-    }
 
     if (pausedOne === false && pausedTwo === false) { // allows for either player to pause
         if (pause.key === 'Escape') {
             playerPauseOne.classList.add('pause-reveal')
             pauseMain.classList.add('pause-reveal')
             fadeout.classList.add('pause-reveal')
+            scrollingBg.style.visibility = 'visible'
 
             playerOnePauseControls.style.visibility = 'visible'
             playerOnePauseControls.style.display = 'block'
@@ -126,6 +125,7 @@ window.addEventListener('keydown', (pause) => {
             playerPauseOne.classList.remove('pause-reveal')
             fadeout.classList.remove('pause-reveal')
             pauseMain.classList.remove('pause-reveal')
+            scrollingBg.style.visibility = 'hidden'
 
             playerOnePauseControls.style.visibility = 'hidden'
             playerOnePauseControls.style.display = 'none'
