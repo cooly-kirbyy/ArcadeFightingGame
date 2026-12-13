@@ -95,13 +95,17 @@
 .scrolling-container::-webkit-scrollbar {
     display: none;
 }
-#scrolling-bg { 
-    z-index: 24;
-    position: absolute;
-    top: -400px;
-    left: -20px;
-}
 
+.scrolling-bg-container { 
+    position: absolute;
+    border: 5px solid hotpink;
+    background-color: blueviolet;
+    top: 120px;
+    height: 300px;
+    width: 100%;
+    z-index: 30;
+    visibility: hidden;
+}
 
 #first-content {
     width: 400px;
