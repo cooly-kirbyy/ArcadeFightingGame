@@ -52,12 +52,14 @@ canvas {                /*centering canvas*/
     width: 150px;
     border-radius: 50%;
     z-index: 15;
-    border: 2px solid black;
+    border: 5px solid rgb(141, 141, 141);
     background-color: rgb(238, 238, 238);
     display: flex;
     justify-content: center;
     align-items: center;
-    font-size: 35px;
+
+    font-size: 60px;
+    font-family: 'Jersey 10', sans-serif;
 }
 
 
@@ -176,7 +178,7 @@ canvas {                /*centering canvas*/
     color: rgb(14, 0, 26);
     font-size: 20px;
     font-weight: bold;
-    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-family: 'Share Tech Mono', monospace;
 }
 #restart.win-reveal {
     visibility: visible;
@@ -187,7 +189,7 @@ canvas {                /*centering canvas*/
     padding-top: 25px;
     color: rgb(14, 0, 26);
     font-size: 50px;
-    font-family: "Luckiest Guy", cursive;
+    font-family: 'Jersey 10', sans-serif;
     text-align: center;
     z-index: 6;
 }
@@ -200,7 +202,7 @@ canvas {                /*centering canvas*/
     padding-top: 25px;
     color: rgb(14, 0, 26);
     font-size: 50px;
-    font-family: "Luckiest Guy", cursive;
+    font-family: 'Jersey 10', sans-serif;
     text-align: center;
     z-index: 7;
 }
@@ -213,7 +215,7 @@ canvas {                /*centering canvas*/
     padding-top: 25px;
     color: rgb(14, 0, 26); 
     font-size: 50px;
-    font-family: "Luckiest Guy", cursive;
+    font-family: 'Jersey 10', sans-serif;
     text-align: center;
     z-index: 8;
 }

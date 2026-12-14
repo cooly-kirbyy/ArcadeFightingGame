@@ -8,6 +8,8 @@ ADD NOW (HIGH PRIORITY):
                     add scrolling animation (like items not in the center are small are more faded out)  (maybe)
                     find a way to add an interesting background to the pause screen
                         (i think a halftone gradient could be interesting?)
+                    texture gradients
+- draw a new clock 
 
 ADD LATER (LOWER PRIORITY):
 - menu screen to direct to main game 

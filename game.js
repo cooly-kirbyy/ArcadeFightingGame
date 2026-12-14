@@ -286,7 +286,7 @@ class spriteONE {
     }
 
     draw() {
-        ctext.fillStyle = 'blue'
+        ctext.fillStyle = 'orange'
         ctext.fillRect(this.position.x,this.position.y, this.width, this.height)
 
         /* punch attack hitbox */
@@ -322,7 +322,7 @@ class spriteONE {
 
         // blocking hitbox 
         if (this.blockActive === true) {
-        ctext.fillStyle = 'cornflowerblue'
+        ctext.fillStyle = 'rgb(255, 206, 100)'
         ctext.fillRect(this.blockingHitBox.position.x, this.blockingHitBox.position.y, this.blockingHitBox.width,this.blockingHitBox.height)
         }
     }
