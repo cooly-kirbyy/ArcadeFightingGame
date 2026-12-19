@@ -234,6 +234,24 @@ function timerRun() {
 }
 timerRun()
 
+class stage {
+    constructor({position, imgSrc}) {
+        this.position = position
+        this.width = 1024
+        this.height = 576
+        this.image = new Image()
+        this.image.src = imgSrc
+    }
+
+    draw() {
+        ctext.drawImage(this.image, this.position.x, this.position.y,)
+
+    }
+
+    update() {
+        this.draw()
+    }
+}
 
 class spriteONE {
     constructor({position, velocity, currentJumps = 0, jumpMax = 2}) {
@@ -606,6 +624,14 @@ class spriteTWO {
     }
 }
 
+const gameStage = new stage({
+    position: {
+        x:0,
+        y:0,
+    },
+    imgSrc: './assets/images/lunch_stage-1.png'
+})
+
 const playerone = new spriteONE({
     
     position:{
@@ -700,6 +726,7 @@ blockCalc()
 function animateFrames() {
     ctext.fillStyle = 'white'
     ctext.fillRect(0,0,canvas.width,canvas.height)
+    gameStage.update()
     playerone.update()
     playertwo.update()
     window.requestAnimationFrame(animateFrames)
