@@ -257,8 +257,8 @@ class spriteONE {
     constructor({position, velocity, currentJumps = 0, jumpMax = 2}) {
         this.position = position
         this.velocity = velocity
-        this.height = 150
-        this.width = 75
+        this.height = 200
+        this.width = 100
         this.currentJumps = currentJumps
         this.jumpMax = jumpMax
         this.currentHealth = healthMax
@@ -278,8 +278,8 @@ class spriteONE {
 
         this.punchAttackHitBox = {
             position: this.position,
-            widthr: 155,
-            widthl: -80,
+            widthr: 200,
+            widthl: -100,
             height: 50
         }
 
@@ -298,7 +298,7 @@ class spriteONE {
 
         this.blockingHitBox = {
             position: this.position,
-            width: 75,
+            width: 100,
             height: 70,
         }
     }
@@ -1021,7 +1021,7 @@ window.addEventListener('keydown', function(p){
         if (pressedKeys.has('KeyS') && pressedKeys.has('KeyD')) {
             const p1BoostPassed = Date.now() - p1LastSlideBoost 
             if (slideBoostCompletedOne === false && p1BoostPassed >= 1000) {
-                playerOneHeight(75)
+                playerOneHeight(100)
                 playerone.velocity.vxr = 10
                 p1LastSlideBoost = Date.now()
 
@@ -1030,13 +1030,13 @@ window.addEventListener('keydown', function(p){
                 }, 500)
             } else {
                 playerone.velocity.vxr = 2.5
-                playerOneHeight(75)
+                playerOneHeight(100)
             }
         }
         else if (pressedKeys.has('KeyS') && pressedKeys.has('KeyA')) {
             const p1BoostPassed = Date.now() - p1LastSlideBoost
             if (slideBoostCompletedOne === false && p1BoostPassed >= 1000) {
-                playerOneHeight(75)
+                playerOneHeight(100)
                 playerone.velocity.vxl = -10
                 p1LastSlideBoost = Date.now()
 
@@ -1045,7 +1045,7 @@ window.addEventListener('keydown', function(p){
                 }, 500)
             } else {
                 playerone.velocity.vxl = -2.5
-                playerOneHeight(75)
+                playerOneHeight(100)
             }
         } 
                 //for projectile
@@ -1086,7 +1086,7 @@ window.addEventListener('keydown', function(p){
             }
         }
         else if (p.code === 'KeyS') {
-                playerOneHeight(75)
+                playerOneHeight(100)
                 console.log('crouching')
             }
         else if (p.code === 'KeyF') {
@@ -1204,7 +1204,7 @@ window.addEventListener('keyup', function(p){
         slideBoostCompletedOne = false
     }
     else if (p.code === 'KeyS') {
-        playerOneHeight(150)
+        playerOneHeight(200)
     }
 
     /*second player controls */

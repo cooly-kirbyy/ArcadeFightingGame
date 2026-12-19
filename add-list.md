@@ -12,6 +12,7 @@ ADD NOW (HIGH PRIORITY):
 - draw a new clock 
 - add button configuration 
 - make seperate file in game.js so i can make it easier to look thru
+- come up with a game name
 
 ADD LATER (LOWER PRIORITY):
 - menu screen to direct to main game 
