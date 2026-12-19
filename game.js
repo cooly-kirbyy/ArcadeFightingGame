@@ -280,26 +280,26 @@ class spriteONE {
             position: this.position,
             widthr: 200,
             widthl: -100,
-            height: 50
+            height: 60
         }
 
         this.kickAttackHitBox = {
             position: this.position,
-            widthr: 195,
-            widthl: -120,
-            height: 50,
+            widthr: 235,
+            widthl: -135,
+            height: 60,
         }
 
         this.projAttackHitbox = {
             position: {x: this.position.x, y:this.position.y},
-            width: 60,
-            height: 60,
+            width: 85,
+            height: 85,
         }
 
         this.blockingHitBox = {
             position: this.position,
             width: 100,
-            height: 70,
+            height: 95,
         }
     }
 
@@ -323,11 +323,11 @@ class spriteONE {
         if (this.kickActive === true) {
             if (this.position.x < playertwo.position.x) {
                 ctext.fillStyle = 'red'
-                ctext.fillRect(this.kickAttackHitBox.position.x, this.kickAttackHitBox.position.y + 25, this.kickAttackHitBox.widthr, this.kickAttackHitBox.height)
+                ctext.fillRect(this.kickAttackHitBox.position.x, this.kickAttackHitBox.position.y + 35, this.kickAttackHitBox.widthr, this.kickAttackHitBox.height)
             }
             else if (this.position.x > playertwo.position.x) {
                 ctext.fillStyle = 'red'
-                ctext.fillRect(this.kickAttackHitBox.position.x, this.kickAttackHitBox.position.y + 25, this.kickAttackHitBox.widthl, this.kickAttackHitBox.height)
+                ctext.fillRect(this.kickAttackHitBox.position.x, this.kickAttackHitBox.position.y + 35, this.kickAttackHitBox.widthl, this.kickAttackHitBox.height)
             }
         }
 
@@ -443,8 +443,8 @@ class spriteTWO {
     constructor({position, velocity, currentJumps = 0, jumpMax = 2}) {
         this.position = position
         this.velocity = velocity
-        this.height = 150
-        this.width = 75
+        this.height = 200
+        this.width = 100
         this.currentJumps = currentJumps
         this.jumpMax = jumpMax
         this.currentHealth = healthMax
@@ -464,28 +464,28 @@ class spriteTWO {
 
         this.punchAttackHitBox = {
             position: this.position,
-            widthl: -80,
-            widthr: 155,
-            height: 50
+            widthl: -100,
+            widthr: 200,
+            height: 60
         }
 
         this.kickAttackHitBox = {
             position: this.position,
-            widthr: 195,
-            widthl: -120,
-            height: 50,
+            widthr: 235,
+            widthl: -135,
+            height: 60,
         }
 
         this.projAttackHitbox = {
             position: {x: this.position.x, y:this.position.y},
-            width: 60,
-            height: 60,
+            width: 85,
+            height: 85,
         }
 
         this.blockingHitBox = {
             position: this.position,
-            width: 75,
-            height: 70,
+            width: 100,
+            height: 95,
         }
     }
 
@@ -509,11 +509,11 @@ class spriteTWO {
         if (this.kickActive === true) {
             if (this.position.x > playerone.position.x) {
                 ctext.fillStyle = 'red'
-                ctext.fillRect(this.kickAttackHitBox.position.x, this.kickAttackHitBox.position.y + 25, this.kickAttackHitBox.widthl, this.kickAttackHitBox.height)
+                ctext.fillRect(this.kickAttackHitBox.position.x, this.kickAttackHitBox.position.y + 35, this.kickAttackHitBox.widthl, this.kickAttackHitBox.height)
             }
             else if (this.position.x < playerone.position.x) {
                 ctext.fillStyle = 'red'
-                ctext.fillRect(this.kickAttackHitBox.position.x, this.kickAttackHitBox.position.y + 25, this.kickAttackHitBox.widthr, this.kickAttackHitBox.height)
+                ctext.fillRect(this.kickAttackHitBox.position.x, this.kickAttackHitBox.position.y + 35, this.kickAttackHitBox.widthr, this.kickAttackHitBox.height)
             }
         }
 
@@ -1107,7 +1107,7 @@ window.addEventListener('keydown', function(p){
         if (pressedKeys.has('ArrowRight') && pressedKeys.has('ArrowDown')) {
             const p2BoostPassed = Date.now() - p2LastSlideBoost
             if (slideBoostCompletedTwo === false && p2BoostPassed >= 1000) {
-                playerTwoHeight(75)
+                playerTwoHeight(100)
                 playertwo.velocity.vxr = 10
                 p2LastSlideBoost = Date.now()
 
@@ -1116,13 +1116,13 @@ window.addEventListener('keydown', function(p){
                 }, 500)
             } else {
                 playertwo.velocity.vxr = 2.5
-                playerTwoHeight(75)
+                playerTwoHeight(100)
             }
         }
         else if (pressedKeys.has('ArrowLeft') && pressedKeys.has('ArrowDown')) {
             const p2BoostPassed = Date.now() - p2LastSlideBoost
             if (slideBoostCompletedTwo === false && p2BoostPassed >= 1000) {
-                playerTwoHeight(75)
+                playerTwoHeight(100)
                 playertwo.velocity.vxl = -10
                 p2LastSlideBoost = Date.now()
 
@@ -1131,7 +1131,7 @@ window.addEventListener('keydown', function(p){
                 }, 500)
             } else {
                 playertwo.velocity.vxl = -2.5
-                playerTwoHeight(75)
+                playerTwoHeight(100)
             }
         }
             // projectile combo
@@ -1172,7 +1172,7 @@ window.addEventListener('keydown', function(p){
             }
         }
         else if (p.code === 'ArrowDown') {
-            playerTwoHeight(75)
+            playerTwoHeight(100)
         }
         else if (p.code === 'Comma') {
             playertwo.punchAttack()
@@ -1219,6 +1219,6 @@ window.addEventListener('keyup', function(p){
         slideBoostCompletedTwo = false
     }
     else if (p.code === 'ArrowDown') {
-        playerTwoHeight(150) 
+        playerTwoHeight(200) 
     }
 })
