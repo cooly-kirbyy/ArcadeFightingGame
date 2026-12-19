@@ -490,7 +490,7 @@ class spriteTWO {
     }
 
     draw() {
-        ctext.fillStyle = 'black'
+        ctext.fillStyle = 'rgb(58, 3, 77)'
         ctext.fillRect(this.position.x,this.position.y, this.width, this.height)
 
         // punch hitbox
@@ -525,7 +525,7 @@ class spriteTWO {
 
         // blocking hitbox
         if (this.blockActive === true) {
-            ctext.fillStyle = 'darkgray'
+            ctext.fillStyle = 'rgb(82, 45, 96)'
             ctext.fillRect(this.blockingHitBox.position.x, this.blockingHitBox.position.y, this.blockingHitBox.width, this.blockingHitBox.height)
         }
     }
