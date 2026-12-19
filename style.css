@@ -88,8 +88,8 @@ canvas {                /*centering canvas*/
     right: 0;
     background-color: #383c36;
     box-shadow:
-    inset 0 0 25px 3px rgba(47, 99, 40, 0.5),
-    0 0 25px 3px rgba(47, 99, 40, 0.7);
+    inset 0 0 25px 2px rgba(47, 99, 40, 0.5),
+    0 0 15px 2px rgba(47, 99, 40, 0.7);
 }
 
 
@@ -111,8 +111,8 @@ canvas {                /*centering canvas*/
     z-index: 14;
     background-color: #383c36;
     box-shadow: 
-    inset 0 0 25px 3px rgba(47, 99, 40, 0.5),
-    0 0 25px 3px rgba(47, 99, 40, 0.7);
+    inset 0 0 15px 2px rgba(47, 99, 40, 0.5),
+    0 0 25px 2px rgba(47, 99, 40, 0.7);
 }
 
 
@@ -143,7 +143,7 @@ canvas {                /*centering canvas*/
     width: 100%;
     z-index: 14;
     background-color: #2b2948;
-    border-radius: 1px;
+    box-shadow: inset 0 0 12px 3px rgba(56, 53, 116, 0.5);
 }
 
 #p2blockborder {
@@ -161,8 +161,9 @@ canvas {                /*centering canvas*/
     height: 100%;
     width: 100%;
     z-index: 14;
-    background-color: #2b2948;
     right: 0px;
+    background-color: #2b2948;
+    box-shadow: inset 0 0 12px 3px rgba(56, 53, 116, 0.5);
 }
 
 
